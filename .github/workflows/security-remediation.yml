@@ -39,8 +39,8 @@ on:
         required: false
         default: true
         type: boolean
-      llm_verification_advice_enabled:
-        description: Use Ollama for advice on failed or unverified upgrades
+      llm_verification_suggestions_enabled:
+        description: Generate informational AI suggestions for failed or unavailable verification
         required: false
         default: true
         type: boolean
@@ -71,4 +71,4 @@ jobs:
       dry_run: ${{ inputs.dry_run }}
       llm_enabled: ${{ inputs.llm_enabled }}
       llm_grouping_enabled: ${{ inputs.llm_grouping_enabled }}
-      llm_verification_advice_enabled: ${{ inputs.llm_verification_advice_enabled }}
+      llm_verification_suggestions_enabled: ${{ inputs.llm_verification_suggestions_enabled }}
